@@ -1,0 +1,460 @@
+/* ====== RESET BÁSICO ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(180deg, #0b0f1a, #141d2b);
+  color: #e4e4e4;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ====== HEADER ====== */
+.header {
+  background: rgba(0, 0, 0, 0.85);
+  border-bottom: 1px solid #222;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+}
+
+.header .logo h1 {
+  color: #00d4ff;
+  font-size: 1.3rem;
+  margin: 0;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+
+.header .logo h1:hover {
+  color: #00f7ff;
+}
+
+/* ====== NAVBAR INLINE (pantallas grandes) ====== */
+.nav .nav-link {
+  color: #e4e4e4;
+  font-weight: 500;
+  transition: color .2s ease;
+}
+.nav .nav-link:hover {
+  color: #00d4ff;
+}
+
+/* ====== ICONOS HEADER ====== */
+.icons .btn i {
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+.icons .btn:hover i {
+  transform: scale(1.2);
+  color: #00d4ff;
+}
+
+/* ====== OFFCANVAS (Sidebar lateral derecho) ====== */
+.offcanvas.text-bg-dark {
+  background: linear-gradient(180deg, #0b0f1a, #141d2b);
+  border-left: 1px solid #222;
+  box-shadow: -4px 0 15px rgba(0, 0, 0, 0.8);
+  width: 260px; /* ancho fijo */
+  transition: transform 0.3s ease-in-out;
+}
+
+.offcanvas-header {
+  border-bottom: 1px solid #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.offcanvas-title {
+  color: #00d4ff;
+  font-weight: bold;
+  letter-spacing: 1px;
+  font-size: 1.2rem;
+}
+
+/* ====== FIX VISIBILIDAD DE LA X EN EL SIDEBAR ====== */
+.offcanvas .btn-close {
+  filter: invert(1) brightness(200%); /* vuelve la X blanca */
+  opacity: 1 !important;
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.offcanvas .btn-close:hover {
+  filter: invert(1) brightness(300%);
+  transform: scale(1.2);
+}
+
+
+.offcanvas .nav-link {
+  padding: 0.8rem 0;
+  color: #e4e4e4;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+.offcanvas .nav-link:hover {
+  color: #00d4ff;
+  transform: translateX(5px);
+}
+
+/* ====== BOTONES GENÉRICOS ====== */
+.btn-custom {
+  display: inline-block;
+  padding: 0.8rem 1.6rem;
+  background: #00d4ff;
+  color: #0b0f1a; /* texto oscuro sobre fondo celeste */
+  font-weight: bold;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  box-shadow: 0 0 12px rgba(0, 212, 255, 0.7);
+  transition: all 0.3s ease;
+  margin-top: 3rem;
+}
+
+.btn-custom:hover {
+  background: #00f7ff;
+  color: #0b0f1a;
+  box-shadow: 0 0 20px #00d4ff, 0 0 40px rgba(0, 212, 255, 0.8);
+  transform: scale(1.05);
+}
+
+.btn-outline-custom {
+  display: inline-block;
+  width: auto;
+  padding: 0.8rem 1.6rem;
+  margin-top: 1rem;
+  background: transparent;
+  color: #00d4ff;
+  font-weight: bold;
+  font-size: 1.1rem;
+  border: 2px solid #00d4ff;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-custom:hover {
+  background: #00d4ff;
+  color: #0b0f1a;
+  box-shadow: 0 0 20px #00d4ff;
+}
+
+
+
+/* ====== CONTENIDO CENTRAL ====== */
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+main h1, main h2 {
+  color: #00d4ff;
+  margin-bottom: 1rem;
+}
+
+main p {
+  max-width: 700px;
+  margin: 0 auto 1.5rem auto;
+  line-height: 1.6;
+  font-size: 1.1rem;
+  color: #ccc;
+}
+
+/* Footer personalizado */
+footer {
+  background: rgba(0, 0, 0, 0.95);
+  color: #fff;
+  padding: 30px 0;
+  text-align: center;
+  border-top: 1px solid #222;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+footer a {
+  color: #00d4ff;
+  margin: 0 10px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #00f7ff;
+}
+
+.footer-links {
+  margin-top: 10px;
+}
+
+
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 768px) {
+  .header .logo h1 {
+    font-size: 1.1rem;
+  }
+  main p {
+    font-size: 1rem;
+  }
+}
+
+/* Variante más pequeña del botón reutilizable */
+.btn-custom-sm {
+  padding: 0.4rem 1rem;   /* 🔹 Menos relleno */
+  font-size: 0.9rem;      /* 🔹 Texto más pequeño */
+  border-radius: 6px;     /* 🔹 Bordes un poco más sutiles */
+  margin-top: 1rem;       /* 🔹 Menos separación superior */
+}
+
+/* ====== TARJETAS PERSONALIZADAS ====== */
+.card {
+  background: rgba(20, 29, 43, 0.85); /* Fondo semitransparente oscuro */
+  color: #e4e4e4;                     /* Texto claro */
+  border: 1px solid #222;             /* Borde tenue */
+  border-radius: 12px;                /* Bordes más suaves */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 212, 255, 0.5);
+}
+
+.card .card-title {
+  color: #00d4ff; /* Títulos destacados */
+}
+
+.card .card-text {
+  color: #ccc; /* Texto descriptivo más claro que el fondo */
+}
+
+.card img {
+  border-radius: 12px 0 0 12px; /* Mantener esquinas redondeadas junto al borde */
+}
+
+/* Contenedor centrado */
+.login-container {
+  flex: 1; /* hace que ocupe todo el espacio disponible */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+
+/* Tarjeta de login */
+.login-card {
+  width: 100%;
+  max-width: 400px;
+  padding: 30px;
+  border-radius: 12px;
+  background: rgba(20, 29, 43, 0.95); /* coherente con tus tarjetas */
+  box-shadow: 0 8px 20px rgba(0, 212, 255, 0.4);
+  color: #e4e4e4;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(0, 212, 255, 0.6);
+}
+
+/* Título de la tarjeta */
+.login-card h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #00d4ff;
+}
+
+/* Inputs estilo form-floating de Bootstrap */
+.login-card .form-floating input {
+  height: 50px;
+  font-size: 1rem;
+  color: #e4e4e4;
+  background: rgba(0,0,0,0.2);
+  border: 1px solid #222;
+}
+
+.login-card .form-floating input:focus {
+  border-color: #00d4ff;
+  box-shadow: 0 0 8px #00d4ff;
+  background: rgba(0,0,0,0.25);
+  color: #fff;
+}
+
+/* Botón de login */
+.btn-login {
+  background-color: #00d4ff;
+  color: #0b0f1a;
+  font-weight: bold;
+  width: 100%;
+  margin-top: 15px;
+  border-radius: 8px;
+  box-shadow: 0 0 12px rgba(0, 212, 255, 0.7);
+  transition: all 0.3s ease;
+}
+
+.btn-login:hover {
+  background-color: #00f7ff;
+  box-shadow: 0 0 20px #00d4ff, 0 0 40px rgba(0, 212, 255, 0.8);
+  transform: scale(1.03);
+}
+
+/* Enlace de olvidé contraseña */
+.forgot-password {
+  display: block;
+  text-align: right;
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #00d4ff;
+  text-decoration: none;
+}
+
+.forgot-password:hover {
+  color: #00f7ff;
+}
+/* Botones de login y registrar igual de tamaño y estilo */
+.btn-auth {
+  flex: 1;                  /* mismo ancho */
+  display: flex;             /* mismo comportamiento */
+  justify-content: center;   
+  align-items: center;       /* centra el texto vertical */
+  height: 50px;              /* altura fija idéntica */
+  font-weight: bold;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 12px rgba(0, 212, 255, 0.7);
+  line-height: 1;
+  margin: 0;                 /* elimina márgenes extra */
+  border: none;
+}
+
+/* Botón Ingresar */
+.btn-login {
+  background-color: #00d4ff;
+  color: #0b0f1a;
+}
+
+.btn-login:hover {
+  background-color: #00f7ff;
+  box-shadow: 0 0 20px #00d4ff, 0 0 40px rgba(0, 212, 255, 0.8);
+  transform: scale(1.03);
+}
+
+/* Botón Registrar */
+.btn-registrar {
+  background-color: #00d4ff; 
+  color: #0b0f1a;
+}
+
+.btn-registrar:hover {
+  background-color: #00f7ff;
+  box-shadow: 0 0 20px #00d4ff, 0 0 40px rgba(0, 212, 255, 0.8);
+  transform: scale(1.03);
+}
+
+/* Contenedor de botones */
+.auth-buttons {
+  display: flex;
+  gap: 10px;
+  align-items: center;       /* asegura que todo esté alineado verticalmente */
+}
+
+
+main {
+  flex: 1; /* Esto hace que main ocupe todo el espacio restante */
+  display: flex;
+  flex-direction: column;
+}
+
+/* ====== CAMPOS FORMULARIO CONTACTO ESTILO LOGIN ====== */
+.contact-input {
+  background: rgba(20, 29, 43, 0.85); /* mismo fondo que las tarjetas */
+  border: 1px solid #222;
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  color: #e4e4e4;
+  font-size: 1rem;
+  width: 100%;
+  transition: all 0.2s ease-in-out;
+}
+
+.contact-input:focus {
+  outline: none;
+  border-color: #00d4ff;
+  box-shadow: 0 0 8px #00d4ff;
+  background: rgba(20, 29, 43, 0.95); /* fondo más claro al enfocar */
+  color: #fff;
+}
+
+
+/* ====== TARJETAS CONTACTO ====== */
+.contact-card {
+  background: rgba(20, 29, 43, 0.85); /* coherente con login y tarjetas existentes */
+  border: 1px solid #222;
+  border-radius: 12px;
+  color: #e4e4e4;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+/* ====== ALTURA UNIFORME PARA TARJETAS CONTACTO ====== */
+.contact-card {
+  min-height: 150px; /* Ajusta según el contenido que tengas */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* centra verticalmente los elementos */
+}
+
+
+.contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 212, 255, 0.5);
+}
+
+/* ====== TÍTULO CONTACTO ====== */
+.contact-title {
+  color: #00d4ff;
+  font-size: 1.25rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+/* ====== ALTURA UNIFORME AUTOMÁTICA PARA TARJETAS ====== */
+.row.contact-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  flex: 1 1 100%; /* permite crecer y encoger uniformemente */
+  min-height: 180px; /* altura mínima opcional */
+}
+
+/* Para pantallas medianas y grandes */
+@media (min-width: 768px) {
+  .contact-card {
+    flex: 1; /* todas las tarjetas toman la misma altura */
+  }
+}
+
